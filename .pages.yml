@@ -1,0 +1,31 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: wiki
+    label: Wiki Pages
+    type: collection
+    path: wiki
+    extension: json
+    format: json
+    fields:
+      - name: title
+        label: Page Title
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: string
+      - name: rarity
+        label: Rarity or Difficulty
+        type: string
+      - name: image
+        label: Infobox Image
+        type: image
+      - name: description
+        label: Short Summary
+        type: text
+      - name: body
+        label: Main Article
+        type: rich-text

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11151d">
+    <meta name="description" content="The Baseplate Fighting Games Wiki: a community guide to badges, weapons, maps, and characters.">
+    <title>Baseplate Fighting Games Wiki</title>
+    <link rel="stylesheet" href="/client/style.css">
+    <script src="/client/viewer.js" defer></script>
+  </head>
+  <body>
+    <header class="wiki-header">
+      <a class="brand" href="/index.html" aria-label="Baseplate Fighting Games Wiki home">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span class="brand-copy">
+          <strong>Baseplate Fighting Games</strong>
+          <span>COMMUNITY WIKI</span>
+        </span>
+      </a>
+
+      <nav class="wiki-nav" aria-label="Wiki categories">
+        <a class="nav-link is-active" href="/index.html" data-category="All" aria-current="page">All</a>
+        <a class="nav-link" href="/index.html?category=Badges" data-category="Badges">Badges</a>
+        <a class="nav-link" href="/index.html?category=Weapons" data-category="Weapons">Weapons</a>
+        <a class="nav-link" href="/index.html?category=Maps" data-category="Maps">Maps</a>
+        <a class="nav-link" href="/index.html?category=Characters" data-category="Characters">Characters</a>
+      </nav>
+
+      <div class="search-wrap">
+        <label class="sr-only" for="wiki-search">Search the wiki</label>
+        <span class="search-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 4.5 4.5"></path>
+          </svg>
+        </span>
+        <input id="wiki-search" type="search" placeholder="Search the wiki..." autocomplete="off" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false">
+        <div id="search-results" class="search-results" role="listbox" aria-label="Search suggestions" hidden></div>
+      </div>
+    </header>
+
+    <main id="app" class="page-shell" aria-live="polite">
+      <div class="loading-state">
+        <span class="loading-spinner" aria-hidden="true"></span>
+        <p>Loading the wiki...</p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <span>Baseplate Fighting Games Wiki</span>
+      <span>Built by the community, for the community.</span>
+    </footer>
+  </body>
+</html>
