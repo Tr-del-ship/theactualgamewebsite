@@ -29,3 +29,80 @@ content:
       - name: body
         label: Main Article
         type: rich-text
+  - name: categories
+    label: Categories
+    type: collection
+    path: categories
+    extension: json
+    format: json
+    fields:
+      - name: name
+        label: Category Name
+        type: string
+        required: true
+      - name: description
+        label: Description
+        type: string
+      - name: order
+        label: Display Order
+        type: number
+  - name: settings
+    label: Site Settings
+    type: file
+    path: site-settings.json
+    format: json
+    fields:
+      - name: siteTitle
+        label: Site Title
+        type: string
+        default: Baseplate Fighting Games Wiki
+      - name: logo
+        label: Custom Logo
+        type: image
+      - name: welcomeHeading
+        label: Homepage Welcome Heading
+        type: string
+        default: Welcome to the Baseplate Fighting Games Wiki
+      - name: welcomeSubtext
+        label: Homepage Description
+        type: text
+      - name: backgroundImage
+        label: Full-page Background Image
+        type: image
+      - name: backgroundColor
+        label: Background Color
+        type: string
+        default: "#141619"
+      - name: surfaceColor
+        label: Surface Color
+        type: string
+        default: "#1e2126"
+      - name: accentColor
+        label: Accent Color
+        type: string
+        default: "#e0a800"
+      - name: textColor
+        label: Text Color
+        type: string
+        default: "#e6e8eb"
+      - name: themePresets
+        label: Theme Presets
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Theme Name
+            type: string
+            required: true
+          - name: backgroundColor
+            label: Background Color
+            type: string
+          - name: surfaceColor
+            label: Surface Color
+            type: string
+          - name: accentColor
+            label: Accent Color
+            type: string
+          - name: textColor
+            label: Text Color
+            type: string
