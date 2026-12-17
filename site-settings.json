@@ -1,12 +1,10 @@
 {
-  "siteTitle": "Baseplate Fighting Games Wiki",
-  "logo": "",
-  "welcomeHeading": "Welcome to the Baseplate Fighting Games Wiki",
-  "welcomeSubtext": "Your community guide to the game. Discover badges, master every weapon, explore the maps, and meet the characters.",
-  "backgroundImage": "",
+  "siteTitle": "Baseplate Fighting Battlegrounds Wiki",
+  "logo": "/images/baseplatefightingimage-1.jpg",
+  "welcomeHeading": "Welcome to the Baseplate Fighting Games Wiki!",
+  "welcomeSubtext": "Welcome to the Baseplate Fighting: Battlegrounds Wiki! Explore guides on gear wall weapons, hidden badges, secret dimensions, and bosses across the map.\n\nCurrent games listed: \nBaseplate Fighting Battlegrounds",
   "backgroundColor": "#141619",
   "surfaceColor": "#1e2126",
   "accentColor": "#e0a800",
-  "textColor": "#e6e8eb",
-  "themePresets": []
+  "textColor": "#e6e8eb"
 }
