@@ -369,7 +369,8 @@
   function renderArticle(entry) {
     const articleBody = document.createElement("div");
     articleBody.className = "article-body";
-    articleBody.innerHTML = safeArticleBody(entry.body);
+    const parsedBody = window.marked.parse(entry.body, { breaks: true });
+    articleBody.innerHTML = safeArticleBody(parsedBody);
     const toc = createTableOfContents(articleBody);
     const categoryTag = entry.category ? `<span class="tag category-tag">${escapeHTML(entry.category)}</span>` : "";
     const rarityTag = entry.rarity ? `<span class="tag rarity-tag">${escapeHTML(entry.rarity)}</span>` : "";
