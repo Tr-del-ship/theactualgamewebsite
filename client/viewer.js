@@ -482,7 +482,7 @@
   async function loadSettings() {
     const response = await fetch("/site-settings.json", { cache: "no-cache" });
     if (response.status === 404) return { ...DEFAULT_SETTINGS };
-    if (!response.ok) throw new Error(`Could not load site settings (${response.status}).`);
+    if (!response.ok) throw new Error(`Could not load site settings, please try again. (${response.status}).`);
     const data = await response.json();
     if (!data || typeof data !== "object" || Array.isArray(data)) {
       throw new Error("The site settings file must contain a JSON object.");
